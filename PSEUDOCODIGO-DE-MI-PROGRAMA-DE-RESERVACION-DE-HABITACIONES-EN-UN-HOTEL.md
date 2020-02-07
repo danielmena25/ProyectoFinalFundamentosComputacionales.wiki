@@ -1,4 +1,5 @@
 # PSEUDOCODIGO DE MI PROGRAMA DE RESERVACION DE HABITACIONES EN UN HOTEL:
+
 Función reportehabitaciones ( )
 
          << "habitaciones reservadas"
