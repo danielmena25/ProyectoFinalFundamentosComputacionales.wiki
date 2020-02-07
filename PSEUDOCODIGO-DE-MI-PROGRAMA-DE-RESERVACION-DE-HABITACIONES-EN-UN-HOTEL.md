@@ -1,7 +1,10 @@
 # PSEUDOCODIGO DE MI PROGRAMA DE RESERVACION DE HABITACIONES EN UN HOTEL:
 Función reportehabitaciones ( )
+
          << "habitaciones reservadas"
-         << "num, tipo, capacidad, coste, ubicacion, reserva"
+
+         << "numero, tipo, capacidad, costo, ubicacion, reserva"
+
          << " "
           Para (i<-0, i<habitaciones, i++) Hacer
 	          Si (ocupada==verdadero) Entonces
