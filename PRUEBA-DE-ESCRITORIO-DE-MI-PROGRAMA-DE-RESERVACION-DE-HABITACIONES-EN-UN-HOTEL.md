@@ -1,1 +1,3 @@
 # PRUEBA DE ESCRITORIO DE MI PROGRAMA DE RESERVACION DE HABITACIONES EN UN HOTEL:
+![PRIMERA HOJA](https://raw.githubusercontent.com/danielmena25/ProyectoFinalFundamentosComputacionales/master/84348841_116496949802625_1482733636699553792_n.jpg)
+![OPCION 1](https://raw.githubusercontent.com/danielmena25/ProyectoFinalFundamentosComputacionales/master/85127963_792514394609629_2749573303382310912_n.jpg)
